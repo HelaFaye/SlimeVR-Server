@@ -73,5 +73,6 @@ This is a fork of the SlimeVR server, a Kotlin/Java desktop/server application c
 - Keep upstream SlimeVR changes and this fork's synthetic/I2SPI integration separate; upstream generally useful fixes with a small, reviewable PR.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent repository is `SlimeVR/SlimeVR-Server`.
 
 This is a SlimeVR server fork with local synthetic tracker work. Review upstream server changes separately from local tracker/I2SPI integration; keep protocols synchronized with sibling projects.
