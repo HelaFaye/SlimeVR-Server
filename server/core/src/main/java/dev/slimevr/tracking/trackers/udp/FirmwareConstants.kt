@@ -62,6 +62,13 @@ enum class BoardType(val id: UInt) {
 	GENERIC_NRF(24u),
 	SLIMEVR_BUTTERFLY_DEV(25u),
 	SLIMEVR_BUTTERFLY(26u),
+	ESP32C6_SUPERMINI(27u),
+	TTGO_TOI_PLUS(28u),
+
+	// HelaFaye/SlimeVR-Tracker-ESP's C5 boards: provisional until upstream assigns ids
+	ESP32C5_DEVKITC1(29u),
+	ESP32C5_RJ45_HUB(30u),
+	SLIMEVR_C5_CHAIN_HUB(31u),
 	DEV_RESERVED(250u),
 	;
 
@@ -95,6 +102,11 @@ enum class BoardType(val id: UInt) {
 		GENERIC_NRF -> "Generic nRF"
 		SLIMEVR_BUTTERFLY_DEV -> "SlimeVR Dev Butterfly"
 		SLIMEVR_BUTTERFLY -> "SlimeVR Butterfly"
+		ESP32C6_SUPERMINI -> "ESP32-C6 SuperMini"
+		TTGO_TOI_PLUS -> "LilyGO T-OI Plus"
+		ESP32C5_DEVKITC1 -> "Espressif ESP32-C5 DevKitC-1"
+		ESP32C5_RJ45_HUB -> "ESP32-C5 RJ45 hub (I2SPI)"
+		SLIMEVR_C5_CHAIN_HUB -> "SlimeVR C5 chain hub (I2SPI)"
 		DEV_RESERVED -> "Prototype"
 	}
 
